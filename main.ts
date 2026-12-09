@@ -9,7 +9,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Reproduce it twice before you fix it once: a bug you cannot trigger on demand is a rumour, not a defect.";
+  "Reproduce it twice before you fix it once: a bug you cannot trigger on demand is a rumour, not a bug.";
 
 const outputDir = process.argv[3] ?? "/output";
 
